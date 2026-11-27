@@ -1,0 +1,10 @@
+Torre Inicial;Bosque Umbral;8
+Torre Inicial;Pantano Mercurio;15
+Bosque Umbral;Cripta Ceniza;10
+Bosque Umbral;Niebla Infinita;6
+Niebla Infinita;Bosque Umbral;6
+Niebla Infinita;Torre Astral;12
+Pantano Mercurio;Cripta Ceniza;7
+Pantano Mercurio;Torre Astral;14
+Cripta Ceniza;Santuario Eclipse;11
+Torre Astral;Santuario Eclipse;9

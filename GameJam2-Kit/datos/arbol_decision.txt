@@ -1,0 +1,15 @@
+Un altar antiguo vibra ante ti. ¿Ofreces tu mana al cristal?
+El cristal te bendice. ¿Prefieres poder arcano (SI) o sanacion (NO)?
+EFECTO:PUNTOS:35|El cristal amplifica tu grimorio (+35 pts).
+#
+#
+EFECTO:CURAR:25|Una luz verde restaura tus heridas (+25 HP).
+#
+#
+Una sombra susurra un trato. ¿Aceptas leer el sello prohibido?
+EFECTO:TRAMPA:15|El sello drena tu energia (-15 HP), pero aprendes su secreto (+10 pts).
+#
+#
+EFECTO:MANA:20|Rechazas la sombra con calma y recuperas concentracion (+20 Mana).
+#
+#
